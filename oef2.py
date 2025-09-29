@@ -1,0 +1,1 @@
+print('labo basic programming \n \t week 1 \n\t\tkennismaking met python,\n\t\twerken met variabelen \nlabo basic programming \n \t week 2')
